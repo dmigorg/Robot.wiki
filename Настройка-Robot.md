@@ -6,7 +6,10 @@ Git for Windows Portable ("thumbdrive edition") необходимо скача�
 * 64-bit Git for Windows Portable.
 
 Для удобной работы в командной строке, нужно настроить переменные среды **path**  
+https://java.com/ru/download/help/path_ru.html  
 Добавьте путь `%Папка установки PortableGit%\cmd`
+
+
 
 **Настройка работы через прокси-сервер**  
 `git config --global http.proxy http://proxy:8080`
