@@ -6,7 +6,7 @@ Git for Windows Portable ("thumbdrive edition") необходимо скача�
 * 64-bit Git for Windows Portable.
 
 Для удобной работы в командной строке, нужно настроить переменные среды **path**  
-Добавьте путь `%Папка установки%\PortableGit\cmd`
+Добавьте путь `%Папка установки PortableGit%\cmd`
 
 **Настройка работы через прокси-сервер**  
 `git config --global http.proxy http://proxy:8080`
@@ -21,7 +21,7 @@ Git for Windows Portable ("thumbdrive edition") необходимо скача�
 создаст каталог **Robot** в текущей папке
 
 ### Обновить программу Robot
-Перейдите в каталог **Robot** и запустите команду  
+Перейдите в папку **Robot** и запустите команду  
 `git pull`
 
 ## Настройка программы Robot
@@ -44,7 +44,7 @@ Git for Windows Portable ("thumbdrive edition") необходимо скача�
 [Список поддерживаемых часовых поясов ](https://www.php.net/manual/ru/timezones.php)
 
 Для удобной работы в командной строке, нужно настроить переменные среды **path**  
-Добавьте путь `%Папка PHP%\`
+Добавьте путь `%Папка установки PHP%\`
 
 ### Настройка конфигурации 
 Переименуйте файл **config.ini.sample** в **config.ini**  
