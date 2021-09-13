@@ -17,8 +17,9 @@ Git for Windows Portable ("thumbdrive edition") необходимо скача�
 
 ## Установка и обновление проекта Robot
 ### Скачать проект Robot  
-git clone https://github.com/dmigorg/Robot.git  
+`git clone https://github.com/dmigorg/Robot.git`  
 создаст каталог **Robot** в текущей папке
 
 ### Обновить проект Robot
-git pull
+Перейдите в каталог **Robot** и запустите команду  
+`git pull`
