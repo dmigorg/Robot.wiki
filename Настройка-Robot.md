@@ -62,6 +62,7 @@ https://java.com/ru/download/help/path_ru.html
 
 ### Настройка задания для использования другого адрес получателя
 Необходимо создать файл **custom.ini** в папке выбранного задания и настроить параметр sender.
+
 Пример файла **custom.ini**:
 `[remd]`
 `sender = to@yandex.ru`
