@@ -67,5 +67,5 @@ https://java.com/ru/download/help/path_ru.html
 
 `[remd]`
 
-`sender = to@yandex.ru`
+`recipient = to@yandex.ru`
 
