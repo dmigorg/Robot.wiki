@@ -34,7 +34,7 @@ https://java.com/ru/download/help/path_ru.html
 * Скачать [psr 1.1.0](https://pecl.php.net/package/psr/1.1.0/windows)  
 
 Переименуйте **php.ini-production** в **php.ini** и внесите следующие настройки:  
-`extension=php_phalcon`  
+`extension=phalcon`  
 `extension=psr`  
 `extension=mbstring`  
 `extension=gettext`  
